@@ -1,0 +1,21 @@
+# Credentials
+.env
+*.env
+!.env.example
+
+# Raw data, caches and run outputs (rebuilt by the scripts)
+02_datos/crudos/
+03_analisis/superficie_arroz/
+03_analisis/resultados_*/
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
