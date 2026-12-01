@@ -71,10 +71,10 @@ Each script documents its options in its docstring (`python <script> --help`). A
   figuras/            main figures
 ```
 
-## Status and related work
+## Status
 
-Working paper in progress: *El calendario y la superficie del arroz vistos desde el satélite* (Rosas and Alva). A companion tool for perennial crops lives in [ndre-fenologia-codigo](https://github.com/JonathanRosasV/ndre-fenologia-codigo).
+Working paper in progress: *El calendario y la superficie del arroz vistos desde el satélite*.
 
-## Authors
+## Author
 
-Jonathan Rosas and Fritz Alva. [LinkedIn](https://www.linkedin.com/in/percyjrosas)
+Jonathan Rosas. [LinkedIn](https://www.linkedin.com/in/percyjrosas)
