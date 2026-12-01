@@ -1,0 +1,16 @@
+# Entorno para los scripts de 02_datos/scripts. Versiones fijadas el 22-nov-2026 con lo instalado en el equipo donde
+# corren las series (Python 3.10.6, lanzador "py -3.10"); auditoría del 22-nov, hallazgo M10.
+#   py -3.10 -m venv .venv
+#   .venv\Scripts\activate          (PowerShell)   |   source .venv/Scripts/activate (Git Bash)
+#   pip install -r requirements.txt
+sentinelhub==3.11.5
+pandas==2.2.2
+numpy==2.1.1
+openpyxl==3.1.5
+matplotlib==3.9.0
+shapely==2.1.2
+pyproj==3.7.1
+rasterio==1.4.4
+requests==2.32.3
+Pillow==10.3.0
+scipy==1.14.1
